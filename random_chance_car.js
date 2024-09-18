@@ -1,9 +1,9 @@
 function redirectToPage() {
     const randomNumber = Math.random();
 
-    if (randomNumber <= 0.1) {
-        window.location.href = "nothing_ghoul.html";
+    if (randomNumber <= 0.9) {
+        window.location.href = "survive.html";
     } else {
-        window.location.href = "nothing_dead.html"; 
+        window.location.href = "die.html"; 
     }
 }
