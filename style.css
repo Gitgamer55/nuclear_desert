@@ -1,25 +1,93 @@
-/* a minimalist set of CSS resets */
-
-/* default to border-box */
-html {
-  box-sizing: border-box;
-  font-size: 16px;
-}
-
-*, *:before, *:after {
-  box-sizing: inherit;
-}
-
-/* adjust typography defaults */
+/* General page styling */
 body {
-  margin: 1rem;
-  font-family: sans-serif;
-  line-height: 1.5;
+    background-color: #2b2b2b; /* Dark, muted background to evoke a harsh environment */
+    color: #e0d8b0; /* Faded sand-like color for text */
+    font-family: 'Courier New', Courier, monospace; /* Rugged, typewriter-style font */
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-image: url('wasteland-background.jpg'); /* Optional background image of a desert wasteland */
+    background-size: cover;
+    background-position: center;
 }
 
-/* images and videos max out at full width */
-img,
-video {
-  height: auto;
-  max-width: 100%;
+/* Centering content */
+h1, a, button {
+    text-align: center;
+    display: block;
+}
+
+/* Header Styling */
+h1 {
+    color: #ffc107;
+    font-size: 3em;
+    margin-top: 20px;
+    text-shadow: 2px 2px 4px #000000; /* Shadow for an ominous feel */
+}
+
+/* Link styling */
+a {
+    font-size: 1.5em;
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 5px;
+    border: 2px solid #ff5722;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+/* Hover effect for the link */
+a:hover {
+    background-color: #ff5722;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+/* Button styling */
+button {
+    font-size: 1.5em;
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 5px;
+    border: 2px solid #ff5722;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+/* Hover effect for the button */
+button:hover {
+    background-color: #ff5722;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+/* Footer or other elements */
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #ffffff;
+    font-size: 0.8em;
+}
+
+/* Make sure everything is responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5em;
+    }
+    a {
+        font-size: 1.2em;
+        padding: 8px 16px;
+    }
 }
