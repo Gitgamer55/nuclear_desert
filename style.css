@@ -6,7 +6,7 @@ body {
     margin: 0;
     padding: 0;
     height: 100%;
-    background-image: url('wasteland-background.jpg'); /* Optional background image of a desert wasteland */
+    background-image: url('https://media.istockphoto.com/id/1399382166/photo/vast-surface-of-planet-mars.jpg?s=612x612&w=0&k=20&c=JGMq4aVOfPa-7pASOyp0xHXrPDUFhvHkDqxQtqw7AZI='); /* Optional background image of a desert wasteland */
     background-size: cover;
     background-position: center;
 }
