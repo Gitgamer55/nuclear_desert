@@ -1,1 +1,0 @@
-Gabriel you can write the rest of the story but I personally think that the Dome is where the bunker should be located. The secret passage in the Hut could just be a dead end, or it leads to a key that unlocks the Thunder Dome. Or you can ignore me and continue with your idea.
